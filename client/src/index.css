@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.defilement-x::-webkit-scrollbar {
+  display: block;
+  height: 6px;
+}
+.defilement-x::-webkit-scrollbar-thumb {
+  background: rgb(139 113 108 / 0.35);
+  border-radius: 9999px;
+}
+.defilement-x::-webkit-scrollbar-track {
+  background: transparent;
+}
